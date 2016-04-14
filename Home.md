@@ -1,3 +1,5 @@
-Welcome to the ONE wiki!
+# The Opportunistic Network Environment (ONE) simulator wiki
 
-We will be gathering relevant information about the ONE simulator here. Now you can go and check out the [README](https://github.com/akeranen/the-one/wiki/README). 
+For general information see [the ONE homepage](https://akeranen.github.io/the-one/).
+
+The [README](https://github.com/akeranen/the-one/wiki/README) gives you information how to get started.
