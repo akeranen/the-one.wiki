@@ -1,5 +1,3 @@
-# Advanced features
-
 The ONE simulator has many features that are not documented anywhere else except in the code. The purpose of this page is to list at least some of those features and give pointers to right places in the source code. Some topics may even get a bit more detailed discussion.
 
 ## Energy simulation
