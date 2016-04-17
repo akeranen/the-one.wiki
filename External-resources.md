@@ -1,5 +1,3 @@
-# External resources
-
 Here's a list of some of the external resources for the ONE simulator created by our user community.
 
 | Author(s) | Description | link |
