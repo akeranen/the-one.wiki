@@ -9,6 +9,7 @@ The key settings are:
 * `initialEnergy` how much energy nodes have in the beginning of the simulation. Can also be range (min, max) of two values and then the initial energy is chosen randomly between the min and max values.
 * `scanEnergy` the amount of energy used each time the node scans for neighbor nodes
 * `transmitEnergy` how much energy is used per second when transferring data
+* `scanResponseEnergy` how much energy is used per device discovery response
 
 If energy simulation is enabled and node runs out of energy, it shuts down the radio interface and does not connect to other nodes anymore. [report.EnergyLevelReport](https://github.com/akeranen/the-one/blob/master/src/report/EnergyLevelReport.java) can be used for generating report of energy levels of different nodes throughout the simulation.
 
